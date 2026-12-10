@@ -1,6 +1,13 @@
 # CHANGELOG
 
 ## Not released
+
+- Update support to Cocotb2.1.0
+
+## v2.0.1
+
+- Update support Python3.13, Verilator5.036, Yosys0.54, Cocotb2.0.1
+
 ## v2.0.0
 
 - Extend SMAesH IP to support AES128/192/256 in encryption and decyption.

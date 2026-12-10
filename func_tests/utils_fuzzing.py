@@ -125,6 +125,9 @@ class SVRStreamBus:
                 d.value = random.randint(0,(2**nbits)-1)
             elif isinstance(d, cocotb.handle.LogicObject):
                 d.value = random.randint(0,1)
+            elif isinstance(d, cocotb.handle.PackedObject):
+                nbits = (d.left - d.right) + 1 
+                d.value = random.randint(0,(2**nbits)-1)
             else:
                 raise ValueError(f"type {type(d)} not supported.")
 
